@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="x.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="5.9714932"
+     inkscape:cx="30.226945"
+     inkscape:cy="53.336743"
+     inkscape:window-width="1440"
+     inkscape:window-height="900"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#e83256;fill-opacity:1;stroke-width:0.346802"
+       id="rect1"
+       width="4.8756356"
+       height="32.208923"
+       x="14.532737"
+       y="-16.10446"
+       ry="3.0135798"
+       rx="2.4378178"
+       transform="matrix(0.70710677,0.70710679,0.70710677,-0.70710679,0,0)" />
+    <rect
+       style="fill:#e83256;fill-opacity:1;stroke-width:0.346802"
+       id="rect1-6"
+       width="4.8756356"
+       height="32.208923"
+       x="-2.4378204"
+       y="-33.075016"
+       ry="3.0135798"
+       rx="2.4378178"
+       transform="rotate(135)" />
+  </g>
+</svg>
